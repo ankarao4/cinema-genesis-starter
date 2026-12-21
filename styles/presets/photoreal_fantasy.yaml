@@ -1,0 +1,10 @@
+id: photoreal_fantasy
+name: Photorealistic Fantasy
+medium: photorealistic_3d
+palette: [earth, antique-gold, forest-green, moonlit-blue]
+lighting: atmospheric-volumetric
+camera: wide-reveal-and-hero-closeup
+animation: grounded-creature-and-character-motion
+vfx: [mist, magical-particles, embers, environmental-weather]
+audio: [orchestral-score, natural-ambience, magical-textures]
+edit_rhythm: slow-build-to-visual-payoff
