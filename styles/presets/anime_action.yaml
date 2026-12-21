@@ -1,0 +1,10 @@
+id: anime_action
+name: Cinematic Anime Action
+medium: anime
+palette: [high-contrast-primary, deep-shadow, luminous-accent]
+lighting: graphic-rim-light
+camera: dynamic-tracking-and-impact-frames
+animation: expressive-smear-and-hold
+vfx: [speed-lines, energy-bursts, debris]
+audio: [hybrid-score, stylized-impacts, movement-whooshes]
+edit_rhythm: rhythmic-action-with-clear-geography
