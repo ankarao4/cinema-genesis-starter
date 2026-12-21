@@ -1,0 +1,10 @@
+id: hollywood_scifi
+name: Hollywood Science-Fiction
+medium: photorealistic_3d
+palette: [graphite, steel-blue, cyan, restrained-amber]
+lighting: cinematic-volumetric
+camera: motivated-dolly-and-tracking
+animation: realistic-physics
+vfx: [smoke, sparks, debris, atmospheric-haze]
+audio: [hybrid-orchestral-score, mechanical-ambience, designed-impacts]
+edit_rhythm: escalating-readable-action
