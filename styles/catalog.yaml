@@ -1,0 +1,9 @@
+visual_media: [photorealistic_3d, stylized_3d, anime, 2d_animation, stop_motion, clay_animation, motion_graphics, documentary, miniature_diorama, game_cinematic]
+genres: [action, adventure, science_fiction, fantasy, horror, mystery, thriller, documentary, educational, comedy]
+camera: [locked_off, slow_dolly_in, dolly_out, tracking, orbit, crane_reveal, aerial_establishing, handheld_energy, macro_detail, over_the_shoulder]
+lighting: [soft_daylight, golden_hour, high_contrast_noir, volumetric_fog, neon_practical, moonlit, studio_three_point, silhouette_backlight]
+animation: [realistic_physics, expressive_character, fluid_motion, stop_motion_timing, procedural_motion, motion_graphics]
+vfx: [fire, smoke, dust, debris, sparks, energy_arcs, magical_particles, weather, water, atmospheric_fog]
+audio:
+  music: [orchestral, electronic, ambient, suspense, hybrid_trailer, acoustic]
+  effects: [impacts, whooshes, footsteps, machinery, creature, environmental]
