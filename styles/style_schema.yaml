@@ -1,0 +1,16 @@
+schema_version: 1
+style:
+  id: unique-style-id
+  name: Human-readable style name
+  medium: photorealistic-3d
+  genre: science-fiction
+  palette: [deep-blue, steel, restrained-cyan]
+  lighting: volumetric-key-light
+  camera: slow-dolly-in
+  lens_language: cinematic-35mm
+  animation: grounded-physical-motion
+  vfx: [atmospheric-particles, practical-debris]
+  audio: [cinematic-score, environmental-ambience]
+  edit_rhythm: deliberate-escalation
+  texture: high-detail
+  aspect_ratio: "16:9"
